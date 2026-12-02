@@ -14,84 +14,138 @@ The projects cover Myanmar language and culture, reference catalogs, calendars, 
 
 Thanks to the developers, testers, original creators, and community participants credited across Burma Project Ideas repositories:
 
-- [@sannlynnhtun-coding](https://github.com/sannlynnhtun-coding)
-- [@theinhtetaung-dev](https://github.com/theinhtetaung-dev)
-- [@myatphonethant-dev](https://github.com/myatphonethant-dev)
-- [@zinlynhtet](https://github.com/zinlynhtet)
-- [@mgchit-coding](https://github.com/mgchit-coding)
-- [@phyuphyuthin-coding](https://github.com/phyuphyuthin-coding)
-- [@naykhantkyaw-coding](https://github.com/naykhantkyaw-coding)
-- [@OatSoeK](https://github.com/OatSoeK)
-- [@thirilinn-dev](https://github.com/thirilinn-dev)
-- [@AiraSan](https://github.com/AiraSan)
-- [@akmm-dev](https://github.com/akmm-dev)
-- [@Amoz19](https://github.com/Amoz19)
-- [@Antaraes](https://github.com/Antaraes)
-- [@aungchanpyae33](https://github.com/aungchanpyae33)
-- [@aungkaungmyat9504](https://github.com/aungkaungmyat9504)
-- [@AungYarzarHein](https://github.com/AungYarzarHein)
-- [@ayechanaung-coding](https://github.com/ayechanaung-coding)
-- [@ayechanaungybm](https://github.com/ayechanaungybm)
-- [@dabria2004](https://github.com/dabria2004)
-- [@Danny7Kri3s](https://github.com/Danny7Kri3s)
-- [@FairyLychee](https://github.com/FairyLychee)
-- [@felixkai34](https://github.com/felixkai34)
-- [@hlaingmyoaungdeveloper](https://github.com/hlaingmyoaungdeveloper)
-- [@hnintheinttheintphyoe](https://github.com/hnintheinttheintphyoe)
-- [@HponeMyatThu](https://github.com/HponeMyatThu)
-- [@htarhtarei670](https://github.com/htarhtarei670)
-- [@htetpyie](https://github.com/htetpyie)
-- [@Kaung-Myat](https://github.com/Kaung-Myat)
-- [@kaungmyathein](https://github.com/kaungmyathein)
-- [@kaungsithu202](https://github.com/kaungsithu202)
-- [@kmthein](https://github.com/kmthein)
-- [@KoTerryHtay](https://github.com/KoTerryHtay)
-- [@kyaw-codes](https://github.com/kyaw-codes)
-- [@KyawKyawHein](https://github.com/KyawKyawHein)
-- [@KyawMgMgThu](https://github.com/KyawMgMgThu)
-- [@LinnHtet29](https://github.com/LinnHtet29)
-- [@LinPaing21](https://github.com/LinPaing21)
-- [@LinThit27](https://github.com/LinThit27)
-- [@mhkhizil](https://github.com/mhkhizil)
-- [@Mi-Mi-Soe](https://github.com/Mi-Mi-Soe)
-- [@minthantkyaw28](https://github.com/minthantkyaw28)
-- [@Minthiketun](https://github.com/Minthiketun)
-- [@Mozart-liv](https://github.com/Mozart-liv)
-- [@myaphoo17](https://github.com/myaphoo17)
-- [@MyatKhineL](https://github.com/MyatKhineL)
-- [@myatphonekhant-developer](https://github.com/myatphonekhant-developer)
-- [@myatthitlwin8](https://github.com/myatthitlwin8)
-- [@n3k00](https://github.com/n3k00)
-- [@NayChiMinThein](https://github.com/NayChiMinThein)
-- [@OatSoeKhant-Coding](https://github.com/OatSoeKhant-Coding)
-- [@ookyawsoe-dev](https://github.com/ookyawsoe-dev)
-- [@PaingSKhant](https://github.com/PaingSKhant)
-- [@peterlianpi](https://github.com/peterlianpi)
-- [@PhoneMinMyat](https://github.com/PhoneMinMyat)
-- [@phonewinttun-dev](https://github.com/phonewinttun-dev)
-- [@phyoko72](https://github.com/phyoko72)
-- [@Phyowunnakyaw](https://github.com/Phyowunnakyaw)
-- [@PhyoZayHtike](https://github.com/PhyoZayHtike)
-- [@Rasunon-Soare](https://github.com/Rasunon-Soare)
-- [@SaiWunnaTun-KP](https://github.com/SaiWunnaTun-KP)
-- [@SaiZayarHtet7](https://github.com/SaiZayarHtet7)
-- [@San-Linn-Phyo](https://github.com/San-Linn-Phyo)
-- [@scm-htethtetkhine](https://github.com/scm-htethtetkhine)
-- [@shinewwaihtun](https://github.com/shinewwaihtun)
-- [@THaSoe](https://github.com/THaSoe)
-- [@ThihaThantSin777](https://github.com/ThihaThantSin777)
-- [@ThomasNine](https://github.com/ThomasNine)
-- [@thukhachanthar](https://github.com/thukhachanthar)
-- [@thukyaw11](https://github.com/thukyaw11)
-- [@thutashein](https://github.com/thutashein)
-- [@wunnaaung-dev](https://github.com/wunnaaung-dev)
-- [@wyMinLwin](https://github.com/wyMinLwin)
-- [@yellhtetaung](https://github.com/yellhtetaung)
-- [@YeYint3424](https://github.com/YeYint3424)
-- [@yeyintaung-coding](https://github.com/yeyintaung-coding)
-- [@YeYintAung94](https://github.com/YeYintAung94)
-- [@yoonren6324](https://github.com/yoonren6324)
-- [@Zinmoeag](https://github.com/Zinmoeag)
+<table>
+  <tr>
+    <td><a href="https://github.com/sannlynnhtun-coding">@sannlynnhtun-coding</a></td>
+    <td><a href="https://github.com/theinhtetaung-dev">@theinhtetaung-dev</a></td>
+    <td><a href="https://github.com/myatphonethant-dev">@myatphonethant-dev</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/zinlynhtet">@zinlynhtet</a></td>
+    <td><a href="https://github.com/mgchit-coding">@mgchit-coding</a></td>
+    <td><a href="https://github.com/phyuphyuthin-coding">@phyuphyuthin-coding</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/naykhantkyaw-coding">@naykhantkyaw-coding</a></td>
+    <td><a href="https://github.com/OatSoeK">@OatSoeK</a></td>
+    <td><a href="https://github.com/thirilinn-dev">@thirilinn-dev</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/AiraSan">@AiraSan</a></td>
+    <td><a href="https://github.com/akmm-dev">@akmm-dev</a></td>
+    <td><a href="https://github.com/Amoz19">@Amoz19</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Antaraes">@Antaraes</a></td>
+    <td><a href="https://github.com/aungchanpyae33">@aungchanpyae33</a></td>
+    <td><a href="https://github.com/aungkaungmyat9504">@aungkaungmyat9504</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/AungYarzarHein">@AungYarzarHein</a></td>
+    <td><a href="https://github.com/ayechanaung-coding">@ayechanaung-coding</a></td>
+    <td><a href="https://github.com/ayechanaungybm">@ayechanaungybm</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/dabria2004">@dabria2004</a></td>
+    <td><a href="https://github.com/Danny7Kri3s">@Danny7Kri3s</a></td>
+    <td><a href="https://github.com/FairyLychee">@FairyLychee</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/felixkai34">@felixkai34</a></td>
+    <td><a href="https://github.com/hlaingmyoaungdeveloper">@hlaingmyoaungdeveloper</a></td>
+    <td><a href="https://github.com/hnintheinttheintphyoe">@hnintheinttheintphyoe</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/HponeMyatThu">@HponeMyatThu</a></td>
+    <td><a href="https://github.com/htarhtarei670">@htarhtarei670</a></td>
+    <td><a href="https://github.com/htetpyie">@htetpyie</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Kaung-Myat">@Kaung-Myat</a></td>
+    <td><a href="https://github.com/kaungmyathein">@kaungmyathein</a></td>
+    <td><a href="https://github.com/kaungsithu202">@kaungsithu202</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/kmthein">@kmthein</a></td>
+    <td><a href="https://github.com/KoTerryHtay">@KoTerryHtay</a></td>
+    <td><a href="https://github.com/kyaw-codes">@kyaw-codes</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/KyawKyawHein">@KyawKyawHein</a></td>
+    <td><a href="https://github.com/KyawMgMgThu">@KyawMgMgThu</a></td>
+    <td><a href="https://github.com/LinnHtet29">@LinnHtet29</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/LinPaing21">@LinPaing21</a></td>
+    <td><a href="https://github.com/LinThit27">@LinThit27</a></td>
+    <td><a href="https://github.com/mhkhizil">@mhkhizil</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Mi-Mi-Soe">@Mi-Mi-Soe</a></td>
+    <td><a href="https://github.com/minthantkyaw28">@minthantkyaw28</a></td>
+    <td><a href="https://github.com/Minthiketun">@Minthiketun</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Mozart-liv">@Mozart-liv</a></td>
+    <td><a href="https://github.com/myaphoo17">@myaphoo17</a></td>
+    <td><a href="https://github.com/MyatKhineL">@MyatKhineL</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/myatphonekhant-developer">@myatphonekhant-developer</a></td>
+    <td><a href="https://github.com/myatthitlwin8">@myatthitlwin8</a></td>
+    <td><a href="https://github.com/n3k00">@n3k00</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/NayChiMinThein">@NayChiMinThein</a></td>
+    <td><a href="https://github.com/OatSoeKhant-Coding">@OatSoeKhant-Coding</a></td>
+    <td><a href="https://github.com/ookyawsoe-dev">@ookyawsoe-dev</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/PaingSKhant">@PaingSKhant</a></td>
+    <td><a href="https://github.com/peterlianpi">@peterlianpi</a></td>
+    <td><a href="https://github.com/PhoneMinMyat">@PhoneMinMyat</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/phonewinttun-dev">@phonewinttun-dev</a></td>
+    <td><a href="https://github.com/phyoko72">@phyoko72</a></td>
+    <td><a href="https://github.com/Phyowunnakyaw">@Phyowunnakyaw</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/PhyoZayHtike">@PhyoZayHtike</a></td>
+    <td><a href="https://github.com/Rasunon-Soare">@Rasunon-Soare</a></td>
+    <td><a href="https://github.com/SaiWunnaTun-KP">@SaiWunnaTun-KP</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/SaiZayarHtet7">@SaiZayarHtet7</a></td>
+    <td><a href="https://github.com/San-Linn-Phyo">@San-Linn-Phyo</a></td>
+    <td><a href="https://github.com/scm-htethtetkhine">@scm-htethtetkhine</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/shinewwaihtun">@shinewwaihtun</a></td>
+    <td><a href="https://github.com/THaSoe">@THaSoe</a></td>
+    <td><a href="https://github.com/ThihaThantSin777">@ThihaThantSin777</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/ThomasNine">@ThomasNine</a></td>
+    <td><a href="https://github.com/thukhachanthar">@thukhachanthar</a></td>
+    <td><a href="https://github.com/thukyaw11">@thukyaw11</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/thutashein">@thutashein</a></td>
+    <td><a href="https://github.com/wunnaaung-dev">@wunnaaung-dev</a></td>
+    <td><a href="https://github.com/wyMinLwin">@wyMinLwin</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/yellhtetaung">@yellhtetaung</a></td>
+    <td><a href="https://github.com/YeYint3424">@YeYint3424</a></td>
+    <td><a href="https://github.com/yeyintaung-coding">@yeyintaung-coding</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/YeYintAung94">@YeYintAung94</a></td>
+    <td><a href="https://github.com/yoonren6324">@yoonren6324</a></td>
+    <td><a href="https://github.com/Zinmoeag">@Zinmoeag</a></td>
+  </tr>
+</table>
 
 ## Project overview
 
